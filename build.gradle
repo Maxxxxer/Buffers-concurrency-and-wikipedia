@@ -1,0 +1,39 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+group = 'fsft'
+version = '1.0-SNAPSHOT'
+
+sourceCompatibility = '17'
+targetCompatibility = '17'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // JWiki for Wikipedia API
+    implementation 'io.github.fastily:jwiki:1.10.0'
+
+    // Gson for JSON processing
+    implementation 'com.google.code.gson:gson:2.10.1'
+
+    // JUnit 5 for testing
+    testImplementation 'org.junit.jupiter:junit-jupiter-api:5.10.0'
+    testRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine:5.10.0'
+
+    // Mockito for mocking - use latest version for Java 24 support
+    testImplementation 'org.mockito:mockito-core:5.14.2'
+}
+
+test {
+    useJUnitPlatform()
+    // Enable ByteBuddy experimental mode for Java 24
+    jvmArgs '-Dnet.bytebuddy.experimental=true'
+}
+
+application {
+    mainClass = 'fsft.wikipedia.WikiMediatorServer'
+}
