@@ -109,4 +109,4 @@ build.gradle                     Java, application and test configuration
 ai_use_disclosure/                AI use disclosure and reflection
 ```
 
-The original project description is available through the [assignment link](https://ubc-ece.craft.me/U4Jv5yd9dLJfhc). See the [AI use disclosure](ai_use_disclosure/README.md) for the accompanying documents.
+The original project description is available through the [assignment link](https://ubc-ece.craft.me/U4Jv5yd9dLJfhc).
